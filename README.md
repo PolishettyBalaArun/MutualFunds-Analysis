@@ -71,5 +71,4 @@ This project performs an end-to-end analysis of Indian mutual funds, covering:
 - 📧 [balaarun203@gmail.com](mailto:balaarun203@gmail.com)
 
 ---
-
 *Part of my data analytics portfolio showcasing end-to-end BI development.*
